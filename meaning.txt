@@ -1,0 +1,81 @@
+| Code    | Meaning (Type of Dwelling)                                                  |
+| ------- | --------------------------------------------------------------------------- |
+| 20  | 1-story single-family home, built in modern styles (e.g., after 1946).      |
+| 30  | 1-story single-family home, older design (before 1945).                     |
+| 40 | 1-story home with finished attic (sometimes called “Cape Cod” style).       |
+| 45 | 1½-story home (finished upstairs, steep roof).                              |
+| 50  | 1½-story home, older style.                                                 |
+| 60 | 2-story single-family home, modern design.                                  |
+| 70  | 2-story single-family home, older design.                                   |
+| 75  | 2½-story home (often older with big attics).                                |
+| 80  | Split-level home.                                                           |
+| 85  | Split foyer home (entryway leads to both upper and lower floors).           |
+| 90  | Duplex (two-family, side-by-side or stacked).                               |
+| 120 | 1-story planned unit development (PUD) – often part of a housing community. |
+| 160 | 2-story PUD.                                                                |
+| 180| Single-family home with extra living quarters (like an in-law unit).        |
+| 190 | Converted house or other mixed-use property.                                |
+
+
+
+
+
+| Code   | Meaning                      | Plain-English Explanation                                 |
+| ------ | ---------------------------- | --------------------------------------------------------- |
+| A  | Agriculture                  | Land intended for farming or agricultural use.            |
+| C  | Commercial                   | For business use (shops, offices, etc.).                  |
+| FV | Floating Village Residential | Special residential zone, often near lakes or waterways.  |
+| I  | Industrial                   | Manufacturing or warehouse areas.                         |
+| RH | Residential High Density     | Apartments or condos; more crowded housing.               |
+| RL | Residential Low Density      | Large lots, detached houses, more space between homes.    |
+| RP | Residential Low Density Park | Special low-density zone near parks or open land.         |
+| RM | Residential Medium Density   | Townhouses, duplexes, or smaller lot single-family homes. |
+
+
+
+
+LotArea is one of the easiest ones to understand — it’s simply the total area of the property’s lot in square feet.
+
+That means it includes:
+
+The house itself
+
+The yard (front, back, and sides)
+
+Any driveway, garden, or extra land that belongs to the property
+
+Example:
+
+LotArea = 8,450 → The land is 8,450 sq ft. That’s about the size of a medium suburban plot.
+
+LotArea = 15,000 → A bigger lot, often found in rural or upscale suburban areas.
+
+LotArea = 5,000 → Smaller lot, more common in urban or densely populated neighborhoods.
+
+Why it matters in price prediction:
+
+Bigger lots often mean higher property value.
+
+But the effect depends on location — a small lot in a premium city area can be worth more than a huge lot in the countryside.
+
+If you want, I can also convert your dataset’s LotArea into square meters or acres so it’s easier to visualize.
+
+
+| Code        | Meaning           | Plain-English Explanation                                           |
+| ----------- | ----------------- | ------------------------------------------------------------------- |
+| VinylSd | Vinyl Siding      | Plastic-based panels; low maintenance, common in modern homes.      |
+| MetalSd | Metal Siding      | Aluminum or steel panels; durable, weather-resistant.               |
+| Wd Sdng | Wood Siding       | Traditional wooden planks; natural look but needs upkeep.           |
+| HdBoard| Hardboard         | Engineered wood product; looks like wood but more uniform.          |
+| Stucco| Stucco            | Cement-like plaster; common in warmer climates.                     |
+| Plywood | Plywood Panels    | Wood sheet siding; economical and simple.                           |
+| **AsbShng | Asbestos Shingles | Old-style cement-asbestos tiles; rare today due to safety concerns. |
+| BrkFace | Brick Face        | Brick veneer (thin brick layer over wood frame).                    |
+| CemntBd | Cement Board      | Fiber-cement panels; durable and rot-resistant.                     |
+| Stone | Stone             | Real or manufactured stone ven                                      |
+
+
+
+
+
+
